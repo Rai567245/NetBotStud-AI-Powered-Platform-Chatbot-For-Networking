@@ -1,0 +1,93 @@
+{
+  "tutor": {
+    "mode": "explain",
+    "level": "intermediate"
+  },
+  "activity": {
+    "2026-12-24": 3,
+    "2026-12-27": 5,
+    "2026-12-29": 9,
+    "2026-12-31": 3
+  },
+  "daily": {
+    "date": "2027-01-01"
+  },
+  "notes_seen": 2,
+  "focus_min": 0,
+  "practice": {
+    "reverse": {
+      "solved": false,
+      "fails": 3,
+      "hints": 1,
+      "code": "def reverse(text):\n    pass  # your code here\n"
+    },
+    "evens": {
+      "solved": false,
+      "fails": 0,
+      "hints": 0,
+      "code": "def evens(numbers):\n    pass  # your code here\n"
+    },
+    "sign": {
+      "solved": false,
+      "fails": 0,
+      "hints": 0,
+      "code": "def sign(n):\n    pass  # your code here\n"
+    },
+    "palindrome": {
+      "solved": false,
+      "fails": 3,
+      "hints": 1,
+      "code": "def is_palindrome(text):\n    pass  # your code here\n"
+    },
+    "lab_name": {
+      "solved": true,
+      "fails": 7,
+      "hints": 1,
+      "code": "enable\nconfigure terminal\nhostname R1\nenable secret cisco123\nend\ncopy running-config startup-config",
+      "on": "2026-12-29"
+    },
+    "lab_console": {
+      "solved": false,
+      "fails": 0,
+      "hints": 0,
+      "code": "! Type your commands below, one per line.\n! You start in user mode: use enable, then configure terminal.\n"
+    },
+    "lab_iface": {
+      "solved": false,
+      "fails": 0,
+      "hints": 0,
+      "code": "! Type your commands below, one per line.\n! You start in user mode: use enable, then configure terminal.\n"
+    }
+  },
+  "lessons": [],
+  "days": [
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-26",
+    "2026-12-27",
+    "2026-12-29",
+    "2026-12-31",
+    "2027-01-01"
+  ],
+  "pinned": [
+    "Show a short Python code example for your last answer.",
+    "How do programming helps to shape our modern technologies nowadays?"
+  ],
+  "code": "import ipaddress\n\nnet = ipaddress.ip_network(\"192.168.1.0/24\")\nprint(net.netmask, net.num_addresses - 2)\n",
+  "quiz_best": [
+    10,
+    10
+  ],
+  "dark": false,
+  "font_size": 10,
+  "sidebar_open": true,
+  "accent": "Green",
+  "known_cards": [
+    "What is the OSI model?"
+  ],
+  "size": "1180x781",
+  "surface": "clean",
+  "accent_ver": 2
+}

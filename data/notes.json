@@ -1,0 +1,14 @@
+[
+  {
+    "id": "1798804085483829400",
+    "q": "What is an OSI model?",
+    "a": "The Open Systems Interconnection (OSI) model is a communication protocol architecture that divides networks into seven layers based on their functions. These layers include physical, data link, network, transport, session, presentation, and application. Each layer has its specific function and communicates with other layers using messages called \"layers\". For example, the physical layer transmits electrical signals between devices while the data link layer handles transmission of digital information over wires or cables. The network layer provides routing and addressing for packets, while the transport layer manages the flow of data across multiple links. Finally, the application layer deals with the actual content of the message, such as text, graphics, audio, video, etc., while the session layer ensures secure communication by establishing connections and negotiating security measures. Overall, the OSI model helps ensure interoperability among different types of networks and devices, allowing them to communicate effectively and efficiently.",
+    "ts": "Jan 1, 2027  7:48 PM"
+  },
+  {
+    "id": "1798804092901657100",
+    "q": "What is an IP Address and the process of it?",
+    "a": "An IP Address is a unique identifier assigned by Internet Protocol (IP) that uniquely identifies each device on a computer network. It consists of four parts separated by dots:\n\n1. The first two numbers represent the network segment (e.g., 192.168.1.1), which determines where the device belongs within the network.\n\n2. The third number represents the host portion (e.g., 192.168.1.100), which specifies the specific device on the network.\n\nThe process of assigning an IP Address involves the following steps:\n\n1. A network administrator assigns a new IP Address to a device using a command line tool such as `ifconfig` or `ip addr`.\n\n2. The device sends out a broadcast message called a multicast packet containing its MAC address and the newly assigned IP Address. This message is received by all devices on the network that have the same MAC address.\n\n3. Each device then receives this broadcast message and updates its local copy of the IP Address table accordingly.\n\n4. Once all devices have updated their local copies of the IP Address table, they start sending packets over the network using the new IP Addresses.\n\nThis process ensures that every device has a unique IP Address and allows for efficient routing and communication between devices on the network.",
+    "ts": "Jan 1, 2027  7:48 PM"
+  }
+]
