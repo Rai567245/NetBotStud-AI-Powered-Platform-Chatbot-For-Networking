@@ -12,8 +12,9 @@ Developed as part of the Integrative Programming and Technology course at the Un
 
 *Earlier StudyPYBot version:*
 
-![alt text](image.png)
-![alt text](image-1.png)
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/f7b69fc8-4e4c-4eac-b018-c36e57af7e19" />
+<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/91393002-adff-4557-aeaf-0bf14119be63" />
+
 
 ## Features
 
