@@ -8,13 +8,10 @@ It began as StudyPYBot, a Python tutor, and grew into a full learning environmen
 
 Developed as part of the Integrative Programming and Technology course at the University of Makati, the system integrates Natural Language Processing (NLP), locally deployed language models, a built-in Cisco IOS-style command-line simulator, and a user-friendly dashboard. Everything runs on the learner's own computer, so it works without an internet connection after the first model download.
 
-## Screenshots
-
-*Earlier StudyPYBot version:*
+## Current Visualization
 
 <img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/f7b69fc8-4e4c-4eac-b018-c36e57af7e19" />
 <img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/91393002-adff-4557-aeaf-0bf14119be63" />
-
 
 ## Features
 
