@@ -10,7 +10,7 @@ Developed as part of the Integrative Programming and Technology course at the Un
 
 ## Current Visualization
 
-<img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/f7b69fc8-4e4c-4eac-b018-c36e57af7e19" />
+<img width="1857" height="1077" alt="image" src="https://github.com/user-attachments/assets/07014cad-bdc9-4113-b0a2-2cff2a4651ea" />
 <img width="1857" height="1078" alt="image" src="https://github.com/user-attachments/assets/91393002-adff-4557-aeaf-0bf14119be63" />
 
 ## Features
