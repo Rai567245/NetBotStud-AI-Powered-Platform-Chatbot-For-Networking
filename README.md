@@ -1,4 +1,4 @@
-# NetBotStud – A Localized LLM Offline Chatbot Assistant for Network Engineering
+# NetBotStud – A Localized Platform for Network Engineering
 
 *Formerly StudyPYBot.*
 
