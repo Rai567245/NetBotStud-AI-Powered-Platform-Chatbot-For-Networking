@@ -1,4 +1,4 @@
-# NetBotStud – A Localized Platform for Network Engineering
+# NetBotStud – A Localized AI Powered Platform for Network Engineering
 
 *Formerly StudyPYBot.*
 
